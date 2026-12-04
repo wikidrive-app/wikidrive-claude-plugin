@@ -1,8 +1,8 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.1.0",
-  "description": "Use your private WikiDrive with Claude: load the rules you saved for a kind of work, use the Human Agents and prompts you enabled, find or keep documents, and save or undo a rule when you ask. WikiDrive keeps your own working rules and documents, and works with ChatGPT and the other AI apps you connect to it.",
+  "version": "2.2.0",
+  "description": "Use your private WikiDrive with Claude: load your working rules, reusable templates, enabled Human Agents, and invited team workspaces, consult blackbox Human Agents, find or keep documents, and save or undo rules on request. Works across Claude, ChatGPT, and your other connected AI apps.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",
@@ -14,14 +14,15 @@
   "keywords": [
     "prompts",
     "rules",
+    "human-agents",
+    "know-how",
     "documents",
     "wiki",
-    "writing",
     "productivity"
   ],
   "icon": "./assets/icon.png",
   "documentationUrl": "https://github.com/wikidrive-app/wikidrive-claude-plugin#readme",
-  "supportUrl": "https://github.com/wikidrive-app/wikidrive-claude-plugin/issues",
-  "privacyPolicyUrl": "https://wikidrive.app/privacy",
-  "termsOfServiceUrl": "https://wikidrive.app/terms"
+  "supportUrl": "https://wikidrive.app/en-global/connect",
+  "privacyPolicyUrl": "https://wikidrive.app/en-global/privacy",
+  "termsOfServiceUrl": "https://wikidrive.app/en-global/terms"
 }
