@@ -1,8 +1,8 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.2.1",
-  "description": "Use your private WikiDrive with Claude: load your own working rules, reusable templates, private team workspace notes, and documents, and save or undo rules when you ask. Works across Claude, ChatGPT, and your other connected AI apps.",
+  "version": "2.3.0",
+  "description": "AI changes. Your way stays. Connect your personal Cross-AI Procedural Brain to Claude: load your working rules, reusable templates, and documents across Claude, ChatGPT, Cursor, Claude Code, Codex, and Gemini, and save or undo rules when you ask.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",
