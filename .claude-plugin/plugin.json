@@ -1,8 +1,8 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.3.0",
-  "description": "AI changes. Your way stays. Connect your personal Cross-AI Procedural Brain to Claude: load your working rules, reusable templates, and documents across Claude, ChatGPT, Cursor, Claude Code, Codex, and Gemini, and save or undo rules when you ask.",
+  "version": "2.3.1",
+  "description": "Your AI forgets. WikiDrive doesn't. Say how you work once; Claude, ChatGPT, Cursor and Gemini remember it. Saves only when you ask.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",
@@ -12,12 +12,14 @@
   "repository": "https://github.com/wikidrive-app/wikidrive-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "prompts",
+    "memory",
+    "ai-memory",
+    "remember",
     "rules",
-    "know-how",
+    "prompts",
     "templates",
-    "documents",
-    "wiki",
+    "mcp",
+    "claude-skills",
     "productivity"
   ],
   "icon": "./.claude-plugin/icon.png",
