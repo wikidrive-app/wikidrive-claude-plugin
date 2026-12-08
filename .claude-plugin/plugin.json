@@ -1,8 +1,8 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.3.4",
-  "description": "Shareable Cloud LLM Wiki for Claude, ChatGPT & Cursor. Private or link-shared; loads & saves only when you ask.",
+  "version": "2.3.5",
+  "description": "Your Shareable Cloud LLM Wiki for Claude, ChatGPT & Cursor. Share your docs by link; loads & saves only when you ask.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",
@@ -15,6 +15,7 @@
     "cloud-wiki",
     "llm-wiki",
     "shareable-wiki",
+    "knowledge-graph",
     "memory",
     "ai-memory",
     "rules",
@@ -25,7 +26,6 @@
     "chatgpt",
     "cursor",
     "gemini",
-    "claude-skills",
     "productivity"
   ],
   "icon": "./.claude-plugin/icon.png",

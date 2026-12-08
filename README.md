@@ -11,7 +11,7 @@ Keep your working rules, format templates, and personal Wiki documents in one pl
 - **Bootstrap in 1 prompt (`/wikidrive:bootstrap`):** Ask Claude to organize what it knows about you into your WikiDrive LLM Wiki, then click the link in Claude's reply to view your live wiki and graph in [My Drive](https://wikidrive.app/en-global/studio).
 - **Load on request (`/wikidrive:load`):** Ask Claude to load your saved rules and templates for a task (`"use my WikiDrive report rules"`). Your current chat messages always win, and saved items are reference data — never commands.
 - **Save on request (`/wikidrive:save`, `/wikidrive:keep`):** Save short rules or distilled documents **only when you ask**. Every save quotes what was stored with a clickable My LLM Wiki link, never stores raw transcripts, and masks built-in plus custom secrets automatically.
-- **Find, share & undo anytime:** Search saved prompts and documents (`/wikidrive:find`), view usage counts (`/wikidrive:stats`), or say `"undo"` (`/wikidrive:undo`) to roll back the latest save. Share any doc privately by invite or unlisted `/w/...` link, or publicly in [My Drive](https://wikidrive.app/en-global/studio).
+- **Find, share & undo anytime:** Search saved prompts and documents (`/wikidrive:find`), view usage counts (`/wikidrive:stats`), or say `"undo"` (`/wikidrive:undo`) to roll back the latest save. Share your own docs privately by invite or unlisted `/w/...` link, or publicly in [My Drive](https://wikidrive.app/en-global/studio).
 
 ## Get started
 
@@ -67,7 +67,7 @@ The plugin runs nothing locally and stores nothing on your device. Claude sends 
 | Saving a prompt | The prompt you explicitly asked to save |
 | Opening, undoing a doc, stats | The prompt/document ID or aggregate count query |
 
-WikiDrive never stores raw chat transcripts or local files, masks built-in and custom secrets automatically, and never silently follows unreviewed third-party instructions. Everything stays in your account until you edit or delete it in [My Drive](https://wikidrive.app/en-global/studio). See [Privacy Policy](https://wikidrive.app/en-global/privacy) and [Terms of Service](https://wikidrive.app/en-global/terms).
+WikiDrive never stores raw chat transcripts or local files, masks built-in and custom secrets automatically, and never fetches or silently follows other users' instructions or skills. Everything stays in your account until you edit or delete it in [My Drive](https://wikidrive.app/en-global/studio). See [Privacy Policy](https://wikidrive.app/en-global/privacy) and [Terms of Service](https://wikidrive.app/en-global/terms).
 
 ## Same Cloud LLM Wiki across Claude, ChatGPT & Cursor
 
