@@ -1,6 +1,6 @@
 # WikiDrive for Claude
 
-[WikiDrive](https://wikidrive.app) is your **Shareable Cloud LLM Wiki** — **Connect in AI. Save. Monetize.** For each kind of work, such as reports, email, slides, research or code, it keeps the working rules (Know-How Graph), reusable format skeletons, and personal Wiki documents you choose to save, and syncs them across **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini).
+[WikiDrive](https://wikidrive.app) is your **Shareable Cloud LLM Wiki** — connect, save, and share by link. For each kind of work, such as reports, email, slides, research or code, it keeps the working rules (Know-How Graph), reusable format skeletons, and personal Wiki documents you choose to save, and syncs them across **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini).
 
 This plugin lets Claude use your private WikiDrive. It contains the WikiDrive connector and seven skills. It has no hooks and no scripts: nothing in it runs on your computer, and it stores nothing on your computer.
 
@@ -94,7 +94,7 @@ MIT, see LICENSE. The WikiDrive name and logo are not covered by the license.
 
 ## 한국어 안내
 
-WikiDrive는 일의 종류마다 내가 직접 정한 작업 규칙(Know-How Graph), 재사용 템플릿, 개인 문서를 모아 두고 **Claude, ChatGPT, Cursor**(및 Claude Code, Codex, Gemini) 등 연결된 모든 AI에서 함께 쓰는 **공유 가능한 클라우드 LLM 위키(Shareable Cloud LLM Wiki)**예요. ("앱에서 만나, 문서로 묶고, 과금한다.") 무료 플랜에서는 개인 위키 문서 5개(시작 문서 1개 별도 무료)와 AI 앱 3개 연결을 기본으로 제공하고, Pro 요금제로 무제한 확장할 수 있어요. 이 플러그인을 넣으면 Claude가 WikiDrive를 이렇게 써요.
+WikiDrive는 일의 종류마다 내가 직접 정한 작업 규칙(Know-How Graph), 재사용 템플릿, 개인 문서를 모아 두고 **Claude, ChatGPT, Cursor**(및 Claude Code, Codex, Gemini) 등 연결된 모든 AI에서 함께 쓰는 **공유형 클라우드 LLM 위키("AI가 기억하고, 링크로 공유하는 위키.")**예요. 무료 플랜에서는 개인 위키 문서 5개(시작 문서 1개 별도 무료)와 AI 앱 3개 연결을 기본으로 제공하고, Pro 요금제로 무제한 확장할 수 있어요. 이 플러그인을 넣으면 Claude가 WikiDrive를 이렇게 써요.
 
 - 내가 말하면 그 일의 내 규칙·템플릿을 불러오고, 내 WikiDrive 주제에 해당하는 일을 시작할 때도 불러올 수 있어요. [내 드라이브](https://wikidrive.app/ko-kr/studio)에서 규칙을 켜고 끈 뒤 다시 불러오면 최신 상태가 바로 반영돼요.
 - Claude에서 저장한 규칙·템플릿·문서는 ChatGPT, Cursor, Claude Code, Codex, Gemini 등 연결된 다른 AI에서도 그대로 이어서 사용할 수 있어요. 저장된 규칙은 참고용 설정으로만 다루며, 검토하지 않은 외부 지시를 임의로 따르거나 대화의 지시를 덮어쓰지 않아요.
