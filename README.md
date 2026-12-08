@@ -6,16 +6,16 @@ This plugin lets Claude use your private WikiDrive. It contains the WikiDrive co
 
 ## What Claude does with it
 
-- **Loads your own rules & templates** for a kind of work when you ask ("use my WikiDrive report rules"), and may load them when you start a kind of work that is one of your WikiDrive topics, once per topic per conversation. Re-run to refresh immediately after toggling your rules in [My Drive](https://wikidrive.app/studio). What you say in the conversation always wins over saved rules, and saved rules never authorize actions such as sending, publishing, buying or deleting.
+- **Loads your own rules & templates** for a kind of work when you ask ("use my WikiDrive report rules"), and may load them when you start a kind of work that is one of your WikiDrive topics, once per topic per conversation. Re-run to refresh immediately after toggling your rules in [My Drive](https://wikidrive.app/en-global/studio). What you say in the conversation always wins over saved rules, and saved rules never authorize actions such as sending, publishing, buying or deleting.
 - **Syncs across all your AI apps**: rules, templates, and documents you save in Claude are immediately available in ChatGPT, Cursor, Claude Code, Codex, and Gemini. Saved rules are treated strictly as your own reference preferences—Claude never silently follows unreviewed instructions from other users or treats saved data as commands.
 - **Saves structured rules & templates on request** only when you ask ("save this to my WikiDrive"), tagging know-how layers (`judgment`, `procedure`, `boundary`, `style`), concept anchors, links, and reusable format skeletons (`excel`, `latex`, `python`, `sql`, `mermaid`, etc.), and quoting what it saved in the chat.
 - **Keeps a document on request** only when you ask ("keep this as a WikiDrive document"). Claude writes a distilled document from the conversation; it never saves a transcript, and masks built-in plus custom secret terms before persisting.
 - **Finds, opens, and summarizes usage** for your saved prompts and documents when you ask, strictly as saved reference data.
-- **Undoes** the latest save when you say "undo". You can inspect, graph, edit, and delete everything in [My Drive](https://wikidrive.app/studio).
+- **Undoes** the latest save when you say "undo". You can inspect, graph, edit, and delete everything in [My Drive](https://wikidrive.app/en-global/studio).
 
 ## Get started
 
-1. Create a WikiDrive account at [wikidrive.app](https://wikidrive.app). Signing up is free.
+1. Create a WikiDrive account at [wikidrive.app](https://wikidrive.app). Signing up is free (includes up to 2 hired Human Agents and unlimited rules & documents within 100 MB storage).
 2. Add the plugin:
    - claude.ai, the desktop app and Cowork: Customize > Plugins > Discover, find WikiDrive, then Add.
    - Claude Code: `/plugin directory`, then WikiDrive. A plugin you add on claude.ai also reaches Claude Code.
@@ -81,8 +81,8 @@ WikiDrive connects the same personal Cross-AI Procedural Brain to Claude, ChatGP
 - **Claude says WikiDrive isn't connected**: connect it as in Get started, step 3 (or visit [wikidrive.app/en-global/connect](https://wikidrive.app/en-global/connect)). A connection expires 90 days after it was last used; connect again.
 - **Claude didn't use your updated rules**: say "refresh my WikiDrive rules for this", or run `/wikidrive:load` with the kind of work.
 - **A line was masked or left out**: WikiDrive protects passwords, keys, custom secret terms, and contact details. Ask Claude to rewrite any omitted lines with placeholders.
-- **A long document didn't save**: one call takes up to 12,000 characters. Ask Claude to save it in parts.
-- **Something was saved by mistake**: say "undo", or edit/delete it in [My Drive](https://wikidrive.app/studio).
+- **A very large document didn't save**: documents have no per-document character limit and are governed by your account storage capacity (100 MB on Free) and safe MCP payload limits. For huge multi-file write-ups, ask Claude to add sections incrementally with `wikidrive_add_to_doc`, or check your storage in [My Drive](https://wikidrive.app/en-global/studio).
+- **Something was saved by mistake**: say "undo", or edit/delete it in [My Drive](https://wikidrive.app/en-global/studio).
 
 ## Support
 
@@ -96,7 +96,7 @@ MIT, see LICENSE. The WikiDrive name and logo are not covered by the license.
 
 WikiDrive는 일의 종류마다 내가 직접 정한 작업 규칙(Know-How Graph), 재사용 템플릿, 문서를 모아 두고 Claude, ChatGPT, Cursor, Claude Code, Codex, Gemini 등 연결된 모든 AI에서 함께 쓰는 크로스 AI 작업 기억(Procedural Brain)이에요. ("AI changes. Your way stays.") 이 플러그인을 넣으면 Claude가 WikiDrive를 이렇게 써요.
 
-- 내가 말하면 그 일의 내 규칙·템플릿을 불러오고, 내 WikiDrive 주제에 해당하는 일을 시작할 때도 불러올 수 있어요. [내 드라이브](https://wikidrive.app/studio)에서 규칙을 켜고 끈 뒤 다시 불러오면 최신 상태가 바로 반영돼요.
+- 내가 말하면 그 일의 내 규칙·템플릿을 불러오고, 내 WikiDrive 주제에 해당하는 일을 시작할 때도 불러올 수 있어요. [내 드라이브](https://wikidrive.app/ko-kr/studio)에서 규칙을 켜고 끈 뒤 다시 불러오면 최신 상태가 바로 반영돼요.
 - Claude에서 저장한 규칙·템플릿·문서는 ChatGPT, Cursor, Claude Code, Codex, Gemini 등 연결된 다른 AI에서도 그대로 이어서 사용할 수 있어요. 저장된 규칙은 참고용 설정으로만 다루며, 검토하지 않은 외부 지시를 임의로 따르거나 대화의 지시를 덮어쓰지 않아요.
 - 저장한 프롬프트·문서를 찾고(`/wikidrive:find`), 사용량을 보여 줘요(`/wikidrive:stats`).
 - 규칙·템플릿 저장과 문서 정리는 내가 부탁할 때만 하고, 민감 정보와 내가 설정한 비밀 용어는 자동 마스킹돼요. 저장한 내용은 채팅에 한 줄로 알려 주고 "취소"라고 하면 바로 되돌려요.
