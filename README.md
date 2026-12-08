@@ -1,6 +1,6 @@
 # WikiDrive for Claude
 
-[WikiDrive](https://wikidrive.app) is your **Shareable Cloud LLM Wiki** — connect, save, and share by link. For each kind of work, such as reports, email, slides, research or code, it keeps the working rules (Know-How Graph), reusable format skeletons, and personal Wiki documents you choose to save, and syncs them across **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini).
+[WikiDrive](https://wikidrive.app) is your **Shareable Cloud LLM Wiki** — private by default, shareable by invite/link (`/w/...`), or publicly shared on Explore. For each kind of work, such as reports, email, slides, research or code, it keeps the working rules (Know-How Graph), reusable format skeletons, and personal Wiki documents you choose to save, and syncs them across **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini).
 
 This plugin lets Claude use your private WikiDrive. It contains the WikiDrive connector and seven skills. It has no hooks and no scripts: nothing in it runs on your computer, and it stores nothing on your computer.
 
@@ -15,7 +15,7 @@ This plugin lets Claude use your private WikiDrive. It contains the WikiDrive co
 
 ## Get started
 
-1. Create a WikiDrive account at [wikidrive.app](https://wikidrive.app). Signing up is free (includes **5 personal Cloud LLM Wiki docs** plus 1 starter doc, **3 connected AI apps** such as Claude, ChatGPT, and Cursor, up to 2 hired Human Agents, and 100 MB storage; **Pro `$9/mo`** unlocks Unlimited docs and AI apps via waitlist at [wikidrive.app/en-global/plans](https://wikidrive.app/en-global/plans)).
+1. Create a WikiDrive account at [wikidrive.app](https://wikidrive.app). Signing up is free (includes **5 personal Cloud LLM Wiki docs** plus 1 starter doc, **3 connected AI apps** such as Claude, ChatGPT, and Cursor, up to 2 shared Human Agents, and 100 MB storage; **Pro `$9/mo`** unlocks Unlimited docs and AI apps via waitlist at [wikidrive.app/en-global/plans](https://wikidrive.app/en-global/plans)).
 2. Add the plugin:
    - claude.ai, the desktop app and Cowork: Customize > Plugins > Discover, find WikiDrive, then Add.
    - Claude Code: `/plugin directory`, then WikiDrive. A plugin you add on claude.ai also reaches Claude Code.
@@ -74,7 +74,7 @@ The plugin never sends your chat transcripts or local files. WikiDrive automatic
 
 ## Same Cloud LLM Wiki across Claude, ChatGPT & Cursor
 
-WikiDrive connects the same Shareable Cloud LLM Wiki to **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini). You can also share individual Wiki docs via unlisted links or publish Human Agents in [My Drive](https://wikidrive.app/en-global/studio). One difference is on purpose: in ChatGPT, WikiDrive can load and save on its own; in Claude, it saves only when you ask.
+WikiDrive connects the same Shareable Cloud LLM Wiki to **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini). Sharing works like a cloud drive: keep everything private by default, share individual Wiki docs via unlisted `/w/...` links or private email invites, or share workflows publicly on Explore in [My Drive](https://wikidrive.app/en-global/studio). One difference is on purpose: in ChatGPT, WikiDrive can load and save on its own; in Claude, it saves only when you ask.
 
 ## Troubleshooting
 
