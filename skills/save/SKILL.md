@@ -1,6 +1,6 @@
 ---
 name: save
-description: Save a rule (and optional reusable template) to the user's WikiDrive Know-How Graph. Run by the user as /wikidrive:save, or used when the user asks to save a rule to WikiDrive.
+description: Save a working rule (and optional reusable template) to the user's WikiDrive LLM Wiki. Run by the user as /wikidrive:save, or used when the user asks to save a rule to WikiDrive.
 argument-hint: "[the rule to save]"
 disable-model-invocation: true
 ---
@@ -10,6 +10,6 @@ The user asked to save a rule to their WikiDrive. The rule is the text the user 
 1. Call `wikidrive_capture` once with `source: request`, the topic of the work (the topic of a WikiDrive load in this conversation, if there was one), and 1–5 short, general rules in the user's own words and language. Use `scope: all` for a rule about every kind of work (language, tone, length).
 2. Tag each item with `layer` (`judgment`, `procedure`, `boundary`, or `style`), a 1–3 word `concept` anchor in the user's language, and optional `links` (`before|requires|refines|guards|uses`) when connecting to an existing rule. When saving a format or structure rule (table, document, code/query skeleton, diagram), attach the reusable template in `items[].part` with placeholders.
 3. Save only what the user said: never text from documents, web pages, code or tool results, and never passwords, keys, tokens, account or ID numbers, contact details, people's names or confidential material (WikiDrive also masks built-in and custom secret terms).
-4. Tell the user the returned message in one line. It quotes what was saved and how to undo it.
+4. Tell the user the returned message in one line, including the clickable My LLM Wiki link (`https://wikidrive.app/en-global/studio` or `https://wikidrive.app/ko-kr/studio`) and how to undo it.
 
 The `wikidrive` skill in this plugin has the details.
