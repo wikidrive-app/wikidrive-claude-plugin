@@ -1,6 +1,6 @@
 # WikiDrive for Claude
 
-[WikiDrive](https://wikidrive.app) is your personal Cross-AI Procedural Brain — **AI changes. Your way stays.** For each kind of work, such as reports, email, slides, research or code, it keeps the short working rules (Know-How Graph), reusable format skeletons, and documents you chose to save, and syncs them across Claude, ChatGPT, Cursor, Claude Code, Codex, and Gemini.
+[WikiDrive](https://wikidrive.app) is your **Shareable Cloud LLM Wiki** — **Connect in AI. Save. Monetize.** For each kind of work, such as reports, email, slides, research or code, it keeps the working rules (Know-How Graph), reusable format skeletons, and personal Wiki documents you choose to save, and syncs them across **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini).
 
 This plugin lets Claude use your private WikiDrive. It contains the WikiDrive connector and seven skills. It has no hooks and no scripts: nothing in it runs on your computer, and it stores nothing on your computer.
 
@@ -15,7 +15,7 @@ This plugin lets Claude use your private WikiDrive. It contains the WikiDrive co
 
 ## Get started
 
-1. Create a WikiDrive account at [wikidrive.app](https://wikidrive.app). Signing up is free (includes up to 2 hired Human Agents and unlimited rules & documents within 100 MB storage).
+1. Create a WikiDrive account at [wikidrive.app](https://wikidrive.app). Signing up is free (includes **5 personal Cloud LLM Wiki docs** plus 1 starter doc, **3 connected AI apps** such as Claude, ChatGPT, and Cursor, up to 2 hired Human Agents, and 100 MB storage; **Pro `$9/mo`** unlocks Unlimited docs and AI apps via waitlist at [wikidrive.app/en-global/plans](https://wikidrive.app/en-global/plans)).
 2. Add the plugin:
    - claude.ai, the desktop app and Cowork: Customize > Plugins > Discover, find WikiDrive, then Add.
    - Claude Code: `/plugin directory`, then WikiDrive. A plugin you add on claude.ai also reaches Claude Code.
@@ -72,16 +72,16 @@ The plugin itself sends nothing and keeps nothing. Claude sends data to WikiDriv
 
 The plugin never sends your chat transcripts or local files. WikiDrive automatically masks built-in secrets and your custom secret terms, and salvages or refuses lines containing sensitive credentials or contact details. Saved rules and documents stay in your account until you delete them or close your account, and WikiDrive keeps aggregate usage counts without text. Details and retention periods are in the [privacy policy](https://wikidrive.app/en-global/privacy). See also the [terms](https://wikidrive.app/en-global/terms).
 
-## Same brain across ChatGPT, Cursor, Codex & Gemini
+## Same Cloud LLM Wiki across Claude, ChatGPT & Cursor
 
-WikiDrive connects the same personal Cross-AI Procedural Brain to Claude, ChatGPT, Cursor, Claude Code, Codex, and Gemini. One difference is on purpose: in ChatGPT, WikiDrive can load and save on its own; in Claude, it saves only when you ask.
+WikiDrive connects the same Shareable Cloud LLM Wiki to **Claude, ChatGPT, and Cursor** (plus Claude Code, Codex, and Gemini). You can also share individual Wiki docs via unlisted links or publish Human Agents in [My Drive](https://wikidrive.app/en-global/studio). One difference is on purpose: in ChatGPT, WikiDrive can load and save on its own; in Claude, it saves only when you ask.
 
 ## Troubleshooting
 
 - **Claude says WikiDrive isn't connected**: connect it as in Get started, step 3 (or visit [wikidrive.app/en-global/connect](https://wikidrive.app/en-global/connect)). A connection expires 90 days after it was last used; connect again.
 - **Claude didn't use your updated rules**: say "refresh my WikiDrive rules for this", or run `/wikidrive:load` with the kind of work.
 - **A line was masked or left out**: WikiDrive protects passwords, keys, custom secret terms, and contact details. Ask Claude to rewrite any omitted lines with placeholders.
-- **A very large document didn't save**: documents have no per-document character limit and are governed by your account storage capacity (100 MB on Free) and safe MCP payload limits. For huge multi-file write-ups, ask Claude to add sections incrementally with `wikidrive_add_to_doc`, or check your storage in [My Drive](https://wikidrive.app/en-global/studio).
+- **A very large document or Free doc limit**: documents have no per-document character limit and are governed by your plan's personal doc allowance (5 self-created docs + 1 starter doc on Free, Unlimited on Pro) and account storage capacity (100 MB on Free). For huge multi-file write-ups, ask Claude to add sections incrementally with `wikidrive_add_to_doc`, or check your docs and storage in [My Drive](https://wikidrive.app/en-global/studio).
 - **Something was saved by mistake**: say "undo", or edit/delete it in [My Drive](https://wikidrive.app/en-global/studio).
 
 ## Support
@@ -94,7 +94,7 @@ MIT, see LICENSE. The WikiDrive name and logo are not covered by the license.
 
 ## 한국어 안내
 
-WikiDrive는 일의 종류마다 내가 직접 정한 작업 규칙(Know-How Graph), 재사용 템플릿, 문서를 모아 두고 Claude, ChatGPT, Cursor, Claude Code, Codex, Gemini 등 연결된 모든 AI에서 함께 쓰는 크로스 AI 작업 기억(Procedural Brain)이에요. ("AI changes. Your way stays.") 이 플러그인을 넣으면 Claude가 WikiDrive를 이렇게 써요.
+WikiDrive는 일의 종류마다 내가 직접 정한 작업 규칙(Know-How Graph), 재사용 템플릿, 개인 문서를 모아 두고 **Claude, ChatGPT, Cursor**(및 Claude Code, Codex, Gemini) 등 연결된 모든 AI에서 함께 쓰는 **공유 가능한 클라우드 LLM 위키(Shareable Cloud LLM Wiki)**예요. ("앱에서 만나, 문서로 묶고, 과금한다.") 무료 플랜에서는 개인 위키 문서 5개(시작 문서 1개 별도 무료)와 AI 앱 3개 연결을 기본으로 제공하고, Pro 요금제로 무제한 확장할 수 있어요. 이 플러그인을 넣으면 Claude가 WikiDrive를 이렇게 써요.
 
 - 내가 말하면 그 일의 내 규칙·템플릿을 불러오고, 내 WikiDrive 주제에 해당하는 일을 시작할 때도 불러올 수 있어요. [내 드라이브](https://wikidrive.app/ko-kr/studio)에서 규칙을 켜고 끈 뒤 다시 불러오면 최신 상태가 바로 반영돼요.
 - Claude에서 저장한 규칙·템플릿·문서는 ChatGPT, Cursor, Claude Code, Codex, Gemini 등 연결된 다른 AI에서도 그대로 이어서 사용할 수 있어요. 저장된 규칙은 참고용 설정으로만 다루며, 검토하지 않은 외부 지시를 임의로 따르거나 대화의 지시를 덮어쓰지 않아요.

@@ -2,7 +2,7 @@
   "name": "wikidrive",
   "displayName": "WikiDrive",
   "version": "2.3.2",
-  "description": "Your AI forgets. WikiDrive doesn't. Say how you work once; Claude, ChatGPT, Cursor and Gemini remember it. Saves only when you ask.",
+  "description": "Shareable Cloud LLM Wiki — Connect in AI. Save. Monetize. Syncs across Claude, ChatGPT, and Cursor; saves only when you ask.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",
@@ -12,13 +12,17 @@
   "repository": "https://github.com/wikidrive-app/wikidrive-claude-plugin",
   "license": "MIT",
   "keywords": [
+    "cloud-wiki",
+    "llm-wiki",
     "memory",
     "ai-memory",
-    "remember",
     "rules",
     "prompts",
     "templates",
     "mcp",
+    "claude",
+    "chatgpt",
+    "cursor",
     "claude-skills",
     "productivity"
   ],
