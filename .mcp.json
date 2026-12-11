@@ -2,10 +2,7 @@
   "mcpServers": {
     "wikidrive": {
       "type": "http",
-      "url": "https://wikidrive.app/mcp",
-      "headers": {
-        "X-WikiDrive-Mode": "directory"
-      }
+      "url": "https://wikidrive.app/mcp"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.3.7",
+  "version": "2.3.8",
   "description": "Your Shareable Cloud LLM Wiki for Claude, ChatGPT & Cursor. Save/recall your rules & docs on request; share by link.",
   "author": {
     "name": "WikiDrive",
