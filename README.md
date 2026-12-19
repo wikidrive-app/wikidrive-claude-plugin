@@ -1,10 +1,26 @@
 # WikiDrive for Claude
 
-**[WikiDrive](https://wikidrive.app) is your Shareable Cloud LLM Wiki** (*KO: AI가 기억하고, 링크로 공유하는 위키.*) — one cloud wiki that your AI remembers and you can share by link.
+Write two versions of an email in Claude. Ask Claude to share them in a WikiDrive team chat so a teammate can pick one and explain why. Keep your writing rules and templates in your personal wiki for the next draft.
 
-Keep your working rules, format templates, and personal Wiki documents in one place across **Claude, ChatGPT, and Cursor**. Sharing works like Google Drive: **Private by default · Invite or Share Link · Public Share**.
+[Connect WikiDrive](https://wikidrive.app/en-global/connect) to use it with Claude.
 
 **Strict request-only mode in Claude:** Nothing runs locally on your device, and there is **no background auto-load or auto-save**. Claude loads from and saves to WikiDrive **only when you ask** (or run `/wikidrive:*`).
+
+## Ask a teammate to choose
+
+[Try the A/B review](https://wikidrive.app/en/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=claude) · [한국어로 체험하기](https://wikidrive.app/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=claude)
+
+The browser demo uses sample data. You can pick A or B without signing in or sending a message.
+
+Once you connect WikiDrive, try this in Claude.
+
+> Use my WikiDrive writing rules to draft two subject lines for our weekly report email. Show both in this chat, then list my WikiDrive team chats. Wait for me to pick a room.
+
+After checking the text and the destination, replace `<team>` with a team you belong to.
+
+> Post A and B in the WikiDrive team chat for `<team>` and ask “Which one would you use, and why?” Keep the rest of this conversation private.
+
+The second request sends a real message to the selected team. Only use text you can share with everyone in that room.
 
 ## What you can do
 
@@ -73,7 +89,7 @@ Your WikiDrive syncs across **Claude, ChatGPT, and Cursor**. One difference is i
 
 ## 한국어 안내
 
-**AI가 기억하고, 링크로 공유하는 위키 — WikiDrive.**
+**Claude와 쓴 초안을 위키드라이브 팀 단톡방에서 동료와 검토해 보세요.** [로그인 없이 A/B 고르기](https://wikidrive.app/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=claude)
 
 내 작업 규칙, 템플릿, 개인 위키 문서를 클라우드 하나에 모아 두고 **Claude, ChatGPT, Cursor**에서 그대로 이어서 쓰는 **공유형 클라우드 LLM 위키**예요. 공유는 구글 드라이브처럼 단순해요: **기본 비공개 · 초대/링크 공유 · 공개 공유**.
 
