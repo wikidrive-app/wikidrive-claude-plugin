@@ -1,8 +1,8 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.3.9",
-  "description": "Your Shareable Cloud LLM Wiki for Claude, ChatGPT & Cursor. Save/recall your rules & docs on request; share by link.",
+  "version": "2.3.10",
+  "description": "Choose a WikiDrive chat, draft a team reply, and keep personal notes in My Chat. Use only when the user asks for WikiDrive. No automatic reads or saves.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",
@@ -12,9 +12,9 @@
   "repository": "https://github.com/wikidrive-app/wikidrive-claude-plugin",
   "license": "MIT",
   "keywords": [
-    "cloud-wiki",
-    "llm-wiki",
-    "shareable-wiki",
+    "team-chat",
+    "my-chat",
+    "ai-assistant",
     "knowledge-graph",
     "memory",
     "ai-memory",

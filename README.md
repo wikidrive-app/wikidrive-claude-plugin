@@ -6,6 +6,12 @@ Write two versions of an email in Claude. Ask Claude to share them in a WikiDriv
 
 **Strict request-only mode in Claude:** Nothing runs locally on your device, and there is **no background auto-load or auto-save**. Claude loads from and saves to WikiDrive **only when you ask** (or run `/wikidrive:*`).
 
+## Choose a chat
+
+Ask “Show my WikiDrive chats without opening messages.” Choose My Chat for personal work or a team chat for shared work. In text-only clients, reply with the number. Choosing a chat leaves its messages untouched.
+
+To answer a request from WikiDrive, paste the request into your connected AI. Review the draft. Ask to share it in the original conversation when it is ready. Check the link after a successful reply.
+
 ## Ask a teammate to choose
 
 [Try the A/B review](https://wikidrive.app/en/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=claude) · [한국어로 체험하기](https://wikidrive.app/try/review/?utm_source=github&utm_medium=referral&utm_campaign=messenger_pair_01&utm_content=claude)
