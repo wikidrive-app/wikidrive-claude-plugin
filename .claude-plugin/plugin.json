@@ -1,8 +1,8 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.3.10",
-  "description": "Choose a WikiDrive chat, draft a team reply, and keep personal notes in My Chat. Use only when the user asks for WikiDrive. No automatic reads or saves.",
+  "version": "2.4.0",
+  "description": "Fast WikiDrive chat and original-file transfer for Claude: confirm the chat, upload original files intact with brief context, and download room messages or attachments. Request-only with no background auto-reads or auto-saves.",
   "author": {
     "name": "WikiDrive",
     "email": "support@wikidrive.app",

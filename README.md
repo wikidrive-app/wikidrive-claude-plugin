@@ -60,8 +60,8 @@ Run from the `/` menu in chat (runs only when you invoke it):
 
 ## What is in this plugin
 
-- **Remote WikiDrive connector:** Hosted remote MCP connector configured for strict request-only loading and saving.
-- **`skills/wikidrive`:** Request-only guidance for bootstrapping, loading, saving, and strict user-approval safety boundaries.
+- **Remote WikiDrive connector:** Hosted remote MCP connector configured for strict request-only loading, saving, and fast original-file transfers.
+- **`skills/wikidrive/SKILL.md` & `transfer.mjs`:** Request-only guidance and streaming SHA-256 transfer helper for confirming destinations, uploading original files intact (`.hwpx`, `.pdf`, `.docx`, `.zip`, `.png`, `.csv`, up to 90 MiB locally or up to 2.5 MiB directly via `inline_file` in browser hosts), and pulling chatroom messages & verified files cleanly.
 - **`skills/bootstrap`, `load`, `save`, `keep`, `find`, `stats`, `undo`:** The slash commands above.
 
 ## Data & safety
