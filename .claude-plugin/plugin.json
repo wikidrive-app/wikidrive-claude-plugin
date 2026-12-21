@@ -1,7 +1,7 @@
 {
   "name": "wikidrive",
   "displayName": "WikiDrive",
-  "version": "2.4.0",
+  "version": "2.4.1",
   "description": "Fast WikiDrive chat and original-file transfer for Claude: confirm the chat, upload original files intact with brief context, and download room messages or attachments. Request-only with no background auto-reads or auto-saves.",
   "author": {
     "name": "WikiDrive",
