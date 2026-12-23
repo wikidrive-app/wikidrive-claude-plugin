@@ -1,13 +1,13 @@
 ---
 name: undo
-description: Undo the latest WikiDrive save in this conversation. Run by the user as /wikidrive:undo, or used when the user asks to undo a WikiDrive change.
+description: Undo one specified rule save or document change made in this conversation in WikiDrive.
 disable-model-invocation: true
 ---
 
-The user asked to undo their latest WikiDrive change in this conversation.
+Use the receipt for the requested change. If the target is unclear, ask which change to undo. Explain the effect before acting when the requested version is ambiguous.
 
-- A rule save: call `wikidrive_revise` with each saved line exactly as the save message quoted it, and its topic or `prompt_id`, without `replace_with`.
-- A document change: call `wikidrive_undo_doc` with the `prompt_id` and `version` the document message showed. To go back one more change, call it again with the new version.
-- No WikiDrive change in this conversation: say so, and note that everything can be reviewed and undone in My Drive.
+- For a rule save, use `wikidrive_revise` with its saved line and topic or prompt ID, omitting the replacement.
+- For a document edit, use `wikidrive_undo_doc` with the matching `prompt_id` and `version`.
+- For a chat message, attachment or an unsupported change, explain that this command cannot undo it. Do not modify other items.
 
-Tell the user the returned message in one line.
+Use a fresh `idempotency_key` where supported. Report only the outcome the tool confirms.
